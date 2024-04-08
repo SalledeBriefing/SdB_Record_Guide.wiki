@@ -338,9 +338,3 @@ Dépendament des résultats, vous pouvez choisir un logiciel qui peux prendre le
 > Dans cet exemple la mémoire est très peu sollicitée, ainsi que le processeur, donc `Seelseries moments` est un bon choix. Sinon `Medal` et `Outplayed` sont également de bon choix. Sinon si la carte graphique était peu sollicitée, `Geforce Experience` ou `Radeon ReLive` aurait été un bon choix.
 
 </details>
-
-___
-
-##### _Merci pour votre lecture, si jamais vous avez des suggestions, nhésitez pas a nous en faire part via le bot `Opérateur SdB` sur le serveur_<br>Le bô esprit, le bô jeu.
-
-[![logo](https://raw.githubusercontent.com/MrLixm/Sdb.branding/main/brand/header/twitter/variantB/SdB.header.twitter.master.png)](https://discord.gg/sdb)
